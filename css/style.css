@@ -1,0 +1,136 @@
+
+/* Valori iniziali  */
+
+:root {
+	--font-family: "Plus Jakarta Sans", sans-serif;
+	--font-mono: "Source Code Pro", monospace;
+	--bg-color-page: #0B0C14;
+	--bg-image-page: url('../img/grid04-DH9I6gw7.webp');
+	--text-color: white;
+	--accent-color: #FFED00;
+	--font-size-accent: 15px;
+}
+
+body {
+	font-family: var(--font-family);
+	background: var(--bg-color-page);
+	padding: 4%;
+	background-image: var(--bg-image-page);
+	background-size: cover;
+	background-repeat: no-repeat;
+}
+
+.container {
+	display: flex;
+	gap: 36px;
+}
+
+
+
+/* Tipografia  */
+
+h1, h3, h5, p {
+	color: var(--text-color);
+}
+
+h1 {
+	font-size: 48px;
+	margin: 0 0 64px 0;
+}
+
+h3 {
+	font-size: 23px;
+	font-weight: 600;
+	margin: 10px 0 0 0;
+}
+
+h3.accent, h5.accent, a.accent {
+	font-family: var(--font-mono);
+	color: var(--accent-color);
+	font-size: var(--font-size-accent);
+	text-transform: uppercase;
+	font-weight: 600;
+	margin: 0;
+}
+
+p {
+	font-size: 16px;
+	line-height: 1.5;
+	margin-top: 12px;
+} 
+
+a, a.accent {
+	text-decoration: none;
+}
+
+
+
+/* Gestione immagini */
+
+.img-container {
+	display: flex;
+	overflow: hidden;
+	border-radius: 10px;
+	margin-bottom: 16px;
+	height: 230px;
+}
+
+a.box > .img-container img {
+	width: 100%;
+	height: auto;
+	object-fit: cover;
+	transition: all .2s ease-out;
+}
+
+a.box:hover > .img-container img {
+	transform: scale(1.05);
+}
+
+
+
+/* Gestione hover */
+
+a.box:hover::after {
+	display: flex;
+	justify-content: flex-end;
+	font-family: var(--font-mono);
+	color: var(--accent-color);
+	font-size: var(--font-size-accent);
+	font-weight: 400;
+	text-transform: uppercase;
+	content: 'leggi tutto';
+}
+
+
+
+/* Media query */
+
+@media screen and (max-width: 1024px) {
+
+	.container {
+		display: block;
+	}
+
+	a.box::after {
+		display: flex;
+		justify-content: flex-end;
+		font-family: var(--font-mono);
+		color: var(--accent-color);
+		font-size: var(--font-size-accent);
+		font-weight: 400;
+		text-transform: uppercase;
+		content: 'leggi tutto';
+		margin-bottom: 60px;
+	}
+
+}
+
+
+
+
+
+
+
+
+
+
